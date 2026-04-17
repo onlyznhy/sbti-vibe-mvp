@@ -1,0 +1,50 @@
+{
+  "standard": [
+    {
+      "code": "ANCHOR",
+      "cn": "锚点型",
+      "en": "Anchor",
+      "intro": "You tend to stabilize structure and rhythm before expanding outward.",
+      "introZh": "你更倾向先稳住结构与节奏，再向外扩展。",
+      "desc": "You value boundaries, steady progress, and dependable follow-through. You often prefer making the base reliable before increasing ambition or scale.",
+      "descZh": "你重视边界感、稳定推进和可靠落地。比起先把目标做大，你通常更愿意先把基础打稳，再逐步扩大行动范围。",
+      "pattern": "L,L,L,H,M,H,M,L,M,H,H,L,L,M,L",
+      "optionalTag": "steady"
+    },
+    {
+      "code": "SPARK",
+      "cn": "火花型",
+      "en": "Spark",
+      "intro": "You are energized by possibility and often move first to open the path.",
+      "introZh": "你常被可能性点燃，也经常第一个出发去打开局面。",
+      "desc": "You often bring starting energy, action bias, and a willingness to test ideas in motion. You are likely to learn by trying and adjusting quickly.",
+      "descZh": "你常常带着启动能量、行动倾向和边做边试的意愿前进。你更容易通过快速尝试和即时调整来学习与推进。",
+      "pattern": "H,H,H,M,M,L,H,H,H,M,L,H,H,H,H",
+      "optionalTag": "bold"
+    },
+    {
+      "code": "WEAVER",
+      "cn": "织网型",
+      "en": "Weaver",
+      "intro": "You connect people and tasks with a flexible but clear sense of rhythm.",
+      "introZh": "你擅长用灵活而清晰的节奏，把人和事情连接起来。",
+      "desc": "You care about relationship quality, collaboration flow, and atmosphere. You often help align people while still moving work forward.",
+      "descZh": "你在意关系质量、协作流动和整体氛围。你常常一边推动事情前进，一边帮助不同的人重新对齐。",
+      "pattern": "M,M,M,M,M,H,H,M,H,M,M,M,M,M,M",
+      "optionalTag": "warm"
+    },
+    {
+      "code": "PRISM",
+      "cn": "棱镜型",
+      "en": "Prism",
+      "intro": "You tend to make sense of things through pattern, structure, and reflection.",
+      "introZh": "你更习惯通过模式、结构与反思来理解复杂事物。",
+      "desc": "You often work from insight, synthesis, and perspective. You may not always be the fastest mover, but you usually offer strong frameworks and explanation.",
+      "descZh": "你常常从洞察、整合和视角切入问题。你未必总是最快行动的人，但通常能给出更强的框架感与解释力。",
+      "pattern": "M,L,M,H,H,H,L,M,M,M,H,M,M,M,L",
+      "optionalTag": "analytic"
+    }
+  ],
+  "extensions": [],
+  "fallback": null
+}

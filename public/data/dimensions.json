@@ -1,0 +1,272 @@
+[
+  {
+    "id": "drive_focus",
+    "name": "Drive Focus",
+    "nameZh": "驱动焦点",
+    "model": "Drive Model",
+    "modelZh": "驱动模型",
+    "order": 1,
+    "levels": {
+      "L": "You rely more on external goals before getting moving.",
+      "M": "You balance outside requirements with internal motivation.",
+      "H": "You are strongly self-driven and likely to start proactively."
+    },
+    "levelsZh": {
+      "L": "你更依赖外部目标或外界推动后再开始行动。",
+      "M": "你能在外部要求和内在动机之间保持平衡。",
+      "H": "你有很强的自驱力，往往会主动启动事情。"
+    }
+  },
+  {
+    "id": "drive_risk",
+    "name": "Risk Trial",
+    "nameZh": "风险试探",
+    "model": "Drive Model",
+    "modelZh": "驱动模型",
+    "order": 2,
+    "levels": {
+      "L": "You prefer safer paths and want clear boundaries first.",
+      "M": "You can test new options while keeping things controlled.",
+      "H": "You are willing to try first and adjust as you go."
+    },
+    "levelsZh": {
+      "L": "你更偏好稳妥路径，希望先确认边界再行动。",
+      "M": "你愿意尝试新选择，但会保留一定控制感。",
+      "H": "你更愿意先试起来，再在过程中边走边调。"
+    }
+  },
+  {
+    "id": "drive_pace",
+    "name": "Push Pace",
+    "nameZh": "推进节奏",
+    "model": "Drive Model",
+    "modelZh": "驱动模型",
+    "order": 3,
+    "levels": {
+      "L": "You prefer a steady rhythm over speed.",
+      "M": "You can shift between stable and fast movement.",
+      "H": "You tend to move quickly once momentum appears."
+    },
+    "levelsZh": {
+      "L": "比起速度，你更偏好稳定、持续的推进节奏。",
+      "M": "你能在稳定推进和快速推进之间切换。",
+      "H": "一旦势头形成，你通常会明显加快推进速度。"
+    }
+  },
+  {
+    "id": "thinking_structure",
+    "name": "Structure Thinking",
+    "nameZh": "结构思维",
+    "model": "Thinking Model",
+    "modelZh": "思维模型",
+    "order": 4,
+    "levels": {
+      "L": "You often clarify structure while working.",
+      "M": "You want some structure but do not overbuild it.",
+      "H": "You prefer to frame the structure before the details."
+    },
+    "levelsZh": {
+      "L": "你常常在做的过程中逐步理清结构。",
+      "M": "你希望有一定结构，但不会过度搭建框架。",
+      "H": "你更喜欢先搭好结构，再进入细节。"
+    }
+  },
+  {
+    "id": "thinking_abstraction",
+    "name": "Abstraction Bias",
+    "nameZh": "抽象倾向",
+    "model": "Thinking Model",
+    "modelZh": "思维模型",
+    "order": 5,
+    "levels": {
+      "L": "You understand things more easily through concrete examples.",
+      "M": "You can switch between examples and principles.",
+      "H": "You often start from pattern, principle, and abstraction."
+    },
+    "levelsZh": {
+      "L": "你更容易通过具体例子来理解事情。",
+      "M": "你能在案例和原理之间来回切换。",
+      "H": "你更习惯从模式、原则和抽象层开始理解。"
+    }
+  },
+  {
+    "id": "thinking_reflection",
+    "name": "Reflection Depth",
+    "nameZh": "反思深度",
+    "model": "Thinking Model",
+    "modelZh": "思维模型",
+    "order": 6,
+    "levels": {
+      "L": "You review lightly and move on quickly.",
+      "M": "You reflect on important moments and summarize them.",
+      "H": "You tend to reflect deeply and extract reusable insight."
+    },
+    "levelsZh": {
+      "L": "你通常做简短回看后就继续向前。",
+      "M": "你会回顾关键时刻，并做出适度总结。",
+      "H": "你倾向深入复盘，并提炼可复用的洞察。"
+    }
+  },
+  {
+    "id": "interaction_warmth",
+    "name": "Interaction Warmth",
+    "nameZh": "互动温度",
+    "model": "Interaction Model",
+    "modelZh": "互动模型",
+    "order": 7,
+    "levels": {
+      "L": "You stay polite but somewhat reserved.",
+      "M": "You balance emotional care with rational clarity.",
+      "H": "You naturally create a warm and welcoming atmosphere."
+    },
+    "levelsZh": {
+      "L": "你会保持礼貌，但整体气质偏克制保留。",
+      "M": "你能在情感关照和理性清晰之间取得平衡。",
+      "H": "你自然会带来更温暖、更容易靠近的氛围。"
+    }
+  },
+  {
+    "id": "interaction_directness",
+    "name": "Expression Directness",
+    "nameZh": "表达直接度",
+    "model": "Interaction Model",
+    "modelZh": "互动模型",
+    "order": 8,
+    "levels": {
+      "L": "You express yourself with more caution and softness.",
+      "M": "You adapt directness depending on the situation.",
+      "H": "You tend to say the key point directly."
+    },
+    "levelsZh": {
+      "L": "你的表达更谨慎，也更注重语气柔和。",
+      "M": "你会根据场景调整自己的直接程度。",
+      "H": "你更倾向直接说出关键观点。"
+    }
+  },
+  {
+    "id": "interaction_collaboration",
+    "name": "Collaboration Openness",
+    "nameZh": "协作开放度",
+    "model": "Interaction Model",
+    "modelZh": "互动模型",
+    "order": 9,
+    "levels": {
+      "L": "You prefer independent work with low coordination needs.",
+      "M": "You are comfortable with both solo and shared work.",
+      "H": "You like frequent collaboration and visible teamwork."
+    },
+    "levelsZh": {
+      "L": "你更偏好独立完成，不希望频繁协调。",
+      "M": "你对独立推进和协作共创都比较适应。",
+      "H": "你喜欢高频协作和更有存在感的团队配合。"
+    }
+  },
+  {
+    "id": "execution_consistency",
+    "name": "Execution Stability",
+    "nameZh": "执行稳定性",
+    "model": "Execution Model",
+    "modelZh": "执行模型",
+    "order": 10,
+    "levels": {
+      "L": "You move more by bursts than by a fixed rhythm.",
+      "M": "You can combine stable progress with occasional sprints.",
+      "H": "You value consistency and regular follow-through."
+    },
+    "levelsZh": {
+      "L": "你的推进更像阶段性爆发，而不是固定节奏。",
+      "M": "你能把稳定推进和偶尔冲刺结合起来。",
+      "H": "你重视持续性和规律性的跟进落地。"
+    }
+  },
+  {
+    "id": "execution_detail",
+    "name": "Detail Control",
+    "nameZh": "细节控制",
+    "model": "Execution Model",
+    "modelZh": "执行模型",
+    "order": 11,
+    "levels": {
+      "L": "You secure the big picture first and refine later.",
+      "M": "You watch the whole and the key details together.",
+      "H": "You naturally notice details and closing gaps."
+    },
+    "levelsZh": {
+      "L": "你通常先保证整体成立，再慢慢补细节。",
+      "M": "你会同时兼顾整体和关键细节。",
+      "H": "你天然更容易注意到细节和收口问题。"
+    }
+  },
+  {
+    "id": "execution_adaptability",
+    "name": "Adaptive Execution",
+    "nameZh": "执行适应性",
+    "model": "Execution Model",
+    "modelZh": "执行模型",
+    "order": 12,
+    "levels": {
+      "L": "You prefer staying close to the original plan.",
+      "M": "You can balance planning with real-time changes.",
+      "H": "You adjust quickly when the situation changes."
+    },
+    "levelsZh": {
+      "L": "你更希望尽量沿着原计划稳定推进。",
+      "M": "你能在既定计划和临场变化之间找到平衡。",
+      "H": "情境变化时，你能很快完成调整并继续推进。"
+    }
+  },
+  {
+    "id": "outlook_optimism",
+    "name": "Optimistic Outlook",
+    "nameZh": "乐观倾向",
+    "model": "Temperament Model",
+    "modelZh": "气质模型",
+    "order": 13,
+    "levels": {
+      "L": "You look at limits and cost before opportunity.",
+      "M": "You can see both opportunity and risk together.",
+      "H": "You tend to notice opportunity and upside quickly."
+    },
+    "levelsZh": {
+      "L": "你会先注意限制和成本，再考虑机会。",
+      "M": "你通常能同时看到机会与风险。",
+      "H": "你更容易先看到机会和上升空间。"
+    }
+  },
+  {
+    "id": "outlook_resilience",
+    "name": "Recovery Resilience",
+    "nameZh": "恢复韧性",
+    "model": "Temperament Model",
+    "modelZh": "气质模型",
+    "order": 14,
+    "levels": {
+      "L": "You need more time to recover from setbacks.",
+      "M": "You can gradually restore your rhythm after a setback.",
+      "H": "You recover quickly and restart with less delay."
+    },
+    "levelsZh": {
+      "L": "挫折发生后，你往往需要更长时间恢复节奏。",
+      "M": "你能逐步把状态拉回到原有节奏。",
+      "H": "你恢复速度较快，也更容易重新出发。"
+    }
+  },
+  {
+    "id": "outlook_expression",
+    "name": "Emotion Visibility",
+    "nameZh": "情绪外显度",
+    "model": "Temperament Model",
+    "modelZh": "气质模型",
+    "order": 15,
+    "levels": {
+      "L": "Your feelings are usually kept inward.",
+      "M": "You express emotion selectively based on context.",
+      "H": "Your feelings are more visible and easy to notice."
+    },
+    "levelsZh": {
+      "L": "你的情绪通常更倾向留在内心，不轻易外露。",
+      "M": "你会根据情境选择性地表达情绪。",
+      "H": "你的情绪更容易被看见，也更容易被感受到。"
+    }
+  }
+]

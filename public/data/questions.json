@@ -1,0 +1,392 @@
+[
+  {
+    "id": "q01",
+    "dim": "drive_focus",
+    "text": {
+      "en": "When a new project appears, what usually pulls you into action first?",
+      "zh": "当一个新项目出现时，最先推动你行动的通常是什么？"
+    },
+    "options": [
+      { "label": { "en": "A clear external goal or request", "zh": "明确的外部目标或要求" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "A mix of outside goals and personal interest", "zh": "外部目标和个人兴趣共同推动" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "A strong inner urge to start", "zh": "强烈的内在冲动让我立刻开始" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q02",
+    "dim": "drive_focus",
+    "text": {
+      "en": "If nobody reminds you, how do you usually handle something you want to do?",
+      "zh": "如果没有人提醒你，你通常会怎样处理一件你想做的事？"
+    },
+    "options": [
+      { "label": { "en": "I wait until the outside timing becomes clearer", "zh": "我会等外部时机更明确再行动" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "I move on it sometimes, depending on my state", "zh": "我会视自己的状态偶尔推进" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "I start it on my own and keep moving", "zh": "我会主动开始并持续推进" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q03",
+    "dim": "drive_risk",
+    "text": {
+      "en": "What is your usual response to an opportunity with upside and uncertainty?",
+      "zh": "面对一个既有潜力又有不确定性的机会时，你通常会怎么反应？"
+    },
+    "options": [
+      { "label": { "en": "Observe first and decide after checking the risk", "zh": "先观察，确认风险后再决定" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Test it in a small and controlled way", "zh": "先小范围、可控地试一下" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Jump in quickly and learn as I go", "zh": "快速投入，在过程中边做边学" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q04",
+    "dim": "drive_risk",
+    "text": {
+      "en": "When a plan includes an unproven approach, what do you usually prefer?",
+      "zh": "当一个计划包含尚未验证的方法时，你通常更倾向于什么？"
+    },
+    "options": [
+      { "label": { "en": "Use the mature method first", "zh": "优先采用成熟的方法" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Try the new option within a safe boundary", "zh": "在安全边界内尝试新方案" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Use the new approach to open the situation", "zh": "直接用新方法打开局面" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q05",
+    "dim": "drive_pace",
+    "text": {
+      "en": "Which push pace feels most like you?",
+      "zh": "以下哪种推进节奏最像你？"
+    },
+    "options": [
+      { "label": { "en": "Steady and controlled", "zh": "稳定而克制地推进" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Flexible based on the task", "zh": "根据任务情况灵活调整" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Fast once I have momentum", "zh": "一有势头就会快速推进" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q06",
+    "dim": "drive_pace",
+    "text": {
+      "en": "How do you usually react when a deadline gets close?",
+      "zh": "当截止时间临近时，你通常会怎样反应？"
+    },
+    "options": [
+      { "label": { "en": "Keep my own pace and finish steadily", "zh": "保持自己的节奏，稳稳完成" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Speed up somewhat when needed", "zh": "在需要时适度提速" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Enter a high-drive sprint mode", "zh": "进入高驱动的冲刺状态" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q07",
+    "dim": "thinking_structure",
+    "text": {
+      "en": "Before handling a complex task, what do you usually do first?",
+      "zh": "在处理一个复杂任务前，你通常先做什么？"
+    },
+    "options": [
+      { "label": { "en": "Start doing and clarify structure on the way", "zh": "先开始做，在过程中理清结构" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "List a few key points before starting", "zh": "开始前先列出几个关键点" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Build the structure first and then do the details", "zh": "先搭好结构，再处理细节" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q08",
+    "dim": "thinking_structure",
+    "text": {
+      "en": "When someone presents a plan, what do you notice first?",
+      "zh": "当别人提出一个方案时，你最先注意的是什么？"
+    },
+    "options": [
+      { "label": { "en": "Whether it can be executed directly", "zh": "它是否可以直接执行" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Whether the key path is clear", "zh": "关键路径是否清晰" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Whether the overall structure makes sense", "zh": "整体结构是否成立" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q09",
+    "dim": "thinking_abstraction",
+    "text": {
+      "en": "At what layer do you most naturally understand a problem?",
+      "zh": "你最自然地会从哪一层来理解一个问题？"
+    },
+    "options": [
+      { "label": { "en": "Concrete example first", "zh": "先看具体例子" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Examples and principles together", "zh": "例子和原则一起看" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Pattern and principle first", "zh": "先看模式和原则" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q10",
+    "dim": "thinking_abstraction",
+    "text": {
+      "en": "When explaining a concept, what is your default style?",
+      "zh": "当你解释一个概念时，你默认会用什么方式？"
+    },
+    "options": [
+      { "label": { "en": "Start with a relatable example", "zh": "先从贴近生活的例子讲起" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Combine concept and example", "zh": "概念和例子结合说明" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Explain the concept framework first", "zh": "先讲清概念框架" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q11",
+    "dim": "thinking_reflection",
+    "text": {
+      "en": "After finishing something, how deeply do you usually review it?",
+      "zh": "完成一件事后，你通常会复盘到什么程度？"
+    },
+    "options": [
+      { "label": { "en": "Briefly and then move on", "zh": "简单回顾一下就继续" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Review the key wins and misses", "zh": "复盘关键得失" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Break down the causes and reusable lessons", "zh": "拆解原因并提炼可复用经验" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q12",
+    "dim": "thinking_reflection",
+    "text": {
+      "en": "When an outcome is not ideal, what do you usually do?",
+      "zh": "当结果不够理想时，你通常会怎么做？"
+    },
+    "options": [
+      { "label": { "en": "Switch to the next thing quickly", "zh": "很快切换到下一件事" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Look back at the key points and continue", "zh": "回看关键节点后继续前进" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Analyze the whole process for patterns", "zh": "分析整个过程，寻找模式" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q13",
+    "dim": "interaction_warmth",
+    "text": {
+      "en": "When working with someone new, how do you usually come across?",
+      "zh": "和新的人合作时，你通常给人的感觉是什么？"
+    },
+    "options": [
+      { "label": { "en": "Polite but somewhat reserved", "zh": "礼貌，但略微保留" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Warm up depending on the response", "zh": "会根据对方反应逐步热络" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Proactively friendly and easygoing", "zh": "主动友好、轻松自然" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q14",
+    "dim": "interaction_warmth",
+    "text": {
+      "en": "What do you most naturally do when someone feels low?",
+      "zh": "当别人情绪低落时，你最自然会怎么做？"
+    },
+    "options": [
+      { "label": { "en": "Give space and avoid pushing", "zh": "给对方空间，不强行介入" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Check in with moderate care", "zh": "适度关心、询问一下" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Actively comfort and lift the mood", "zh": "主动安慰并尝试带动气氛" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q15",
+    "dim": "interaction_directness",
+    "text": {
+      "en": "How do you usually express disagreement?",
+      "zh": "你通常如何表达不同意见？"
+    },
+    "options": [
+      { "label": { "en": "Protect the relationship first and soften the point", "zh": "先顾及关系，再柔和表达观点" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Balance clarity and tact", "zh": "兼顾清晰和分寸" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Say the key point directly", "zh": "直接说出关键观点" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q16",
+    "dim": "interaction_directness",
+    "text": {
+      "en": "When a misunderstanding appears in communication, what do you do?",
+      "zh": "沟通中出现误解时，你通常会怎么做？"
+    },
+    "options": [
+      { "label": { "en": "Read the room before speaking", "zh": "先观察气氛，再决定怎么说" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Clarify in a timely but gentle way", "zh": "及时但温和地澄清" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Point it out directly and realign quickly", "zh": "直接指出并迅速重新对齐" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q17",
+    "dim": "interaction_collaboration",
+    "text": {
+      "en": "Which collaboration mode feels most natural to you?",
+      "zh": "哪种协作方式对你来说最自然？"
+    },
+    "options": [
+      { "label": { "en": "Clear boundaries and independent work", "zh": "边界清晰，各自独立完成" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Coordinate at important moments", "zh": "在关键时刻再进行协同" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "High-frequency collaboration and shared movement", "zh": "高频协作，共同推进" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q18",
+    "dim": "interaction_collaboration",
+    "text": {
+      "en": "How do you usually respond when others want to get involved?",
+      "zh": "当别人想要参与进来时，你通常会怎么回应？"
+    },
+    "options": [
+      { "label": { "en": "Prefer to finish the core part by myself first", "zh": "更倾向先自己完成核心部分" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Take in some input as needed", "zh": "按需要吸收部分输入" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Gladly pull people into the process", "zh": "愿意把别人拉进过程里一起做" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q19",
+    "dim": "execution_consistency",
+    "text": {
+      "en": "How do you usually complete work over time?",
+      "zh": "随着时间推进，你通常是怎样完成工作的？"
+    },
+    "options": [
+      { "label": { "en": "By bursts when energy arrives", "zh": "有状态时集中爆发完成" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Mostly steady with some bursts", "zh": "大多稳定推进，偶尔冲刺" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Through consistent and regular progress", "zh": "通过稳定而持续的推进完成" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q20",
+    "dim": "execution_consistency",
+    "text": {
+      "en": "What matters most to you in a long task?",
+      "zh": "在一个长期任务里，你最看重什么？"
+    },
+    "options": [
+      { "label": { "en": "Get an early visible result", "zh": "尽早拿到一个看得见的结果" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Keep key milestones from slipping", "zh": "守住关键里程碑不失速" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Build a sustainable execution rhythm", "zh": "建立可持续的执行节奏" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q21",
+    "dim": "execution_detail",
+    "text": {
+      "en": "Near delivery, what do you usually care about most?",
+      "zh": "临近交付时，你通常最在意什么？"
+    },
+    "options": [
+      { "label": { "en": "Making sure the main body is complete", "zh": "确保主体内容完整" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Balancing the whole with the key details", "zh": "兼顾整体与关键细节" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Checking lots of edge details carefully", "zh": "仔细检查很多边角细节" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q22",
+    "dim": "execution_detail",
+    "text": {
+      "en": "When someone gives you a basically finished result, what do you notice first?",
+      "zh": "当别人给你一个基本完成的成果时，你最先会注意什么？"
+    },
+    "options": [
+      { "label": { "en": "Whether it works well enough", "zh": "它是否已经足够可用" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "A few important detail points", "zh": "几个关键细节是否到位" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Many detail and polish issues", "zh": "很多细节和润色问题" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q23",
+    "dim": "execution_adaptability",
+    "text": {
+      "en": "If requirements change during execution, what is your default response?",
+      "zh": "如果执行过程中需求发生变化，你默认会怎么应对？"
+    },
+    "options": [
+      { "label": { "en": "Stabilize the original plan first", "zh": "先稳住原计划再说" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Assess the impact before changing", "zh": "先评估影响，再决定是否调整" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Switch direction quickly and keep moving", "zh": "迅速切换方向并继续推进" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q24",
+    "dim": "execution_adaptability",
+    "text": {
+      "en": "When conditions shift on the spot, what are you most like?",
+      "zh": "当现场条件临时变化时，你最像哪一种？"
+    },
+    "options": [
+      { "label": { "en": "Prefer keeping control through the original path", "zh": "更想沿原路线维持控制" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Adjust flexibly within the rules", "zh": "在规则内灵活调整" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Reorganize fast while the situation changes", "zh": "在变化中快速重组行动" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q25",
+    "dim": "outlook_optimism",
+    "text": {
+      "en": "When a new opportunity appears, what do you notice first?",
+      "zh": "当一个新机会出现时，你最先注意到什么？"
+    },
+    "options": [
+      { "label": { "en": "Risk and limitation", "zh": "风险和限制" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Both opportunity and risk", "zh": "机会和风险都会看到" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Possibility and upside", "zh": "可能性和上升空间" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q26",
+    "dim": "outlook_optimism",
+    "text": {
+      "en": "In a future-oriented team discussion, what do you usually bring first?",
+      "zh": "在一个面向未来的团队讨论中，你通常先带来什么？"
+    },
+    "options": [
+      { "label": { "en": "Reality check and cost awareness", "zh": "现实校准和成本意识" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Balance between possibility and feasibility", "zh": "在可能性和可行性间做平衡" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Energy around what could work", "zh": "对可行机会的积极能量" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q27",
+    "dim": "outlook_resilience",
+    "text": {
+      "en": "After a setback, how quickly do you usually recover your momentum?",
+      "zh": "遭遇挫折后，你通常多久能恢复原有节奏？"
+    },
+    "options": [
+      { "label": { "en": "I usually need a longer reset", "zh": "我通常需要更长时间重整状态" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "I recover gradually and continue", "zh": "我会逐步恢复并继续前进" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "I usually regain momentum quickly", "zh": "我通常能很快找回节奏" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q28",
+    "dim": "outlook_resilience",
+    "text": {
+      "en": "What happens when your plan gets interrupted?",
+      "zh": "当你的计划被打断时，会发生什么？"
+    },
+    "options": [
+      { "label": { "en": "I need time to reorganize myself", "zh": "我需要时间重新整理自己" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "I wobble a bit but can regain rhythm", "zh": "我会短暂摇摆，但能重新找回节奏" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "I adapt quickly and keep going", "zh": "我会很快适应并继续前进" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q29",
+    "dim": "outlook_expression",
+    "text": {
+      "en": "How visible are your emotions to other people?",
+      "zh": "你的情绪对别人来说有多容易被看出来？"
+    },
+    "options": [
+      { "label": { "en": "Usually not very visible", "zh": "通常不太明显" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Visible to familiar people", "zh": "熟悉的人比较容易看出来" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Usually easy to notice", "zh": "通常很容易被注意到" }, "value": 5, "optionalKey": "C" }
+    ]
+  },
+  {
+    "id": "q30",
+    "dim": "outlook_expression",
+    "text": {
+      "en": "When you feel strongly about something, what do you usually do?",
+      "zh": "当你对一件事有强烈感受时，你通常会怎么做？"
+    },
+    "options": [
+      { "label": { "en": "Keep it inward first", "zh": "先把感受放在心里" }, "value": 1, "optionalKey": "A" },
+      { "label": { "en": "Express it in the right moment", "zh": "在合适的时候表达出来" }, "value": 3, "optionalKey": "B" },
+      { "label": { "en": "Show it naturally and directly", "zh": "自然直接地表现出来" }, "value": 5, "optionalKey": "C" }
+    ]
+  }
+]

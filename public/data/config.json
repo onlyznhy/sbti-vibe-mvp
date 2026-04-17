@@ -1,0 +1,127 @@
+{
+  "display": {
+    "title": {
+      "en": "SBTI Style Personality Test",
+      "zh": "SBTI 风格人格测试"
+    },
+    "subtitle": {
+      "en": "A lightweight 15-dimension vibe check for how you think, connect, and act.",
+      "zh": "一份轻量级 15 维氛围测试，观察你的思考、连接与行动方式。"
+    },
+    "description": {
+      "en": "This learning-oriented MVP uses local JSON data as the single content source.",
+      "zh": "这个学习型 MVP 以本地 JSON 作为唯一内容来源，帮助你快速完成一次风格化人格测验体验。"
+    },
+    "durationText": {
+      "en": "Estimated time: 3 to 8 minutes",
+      "zh": "预计用时：3 到 8 分钟"
+    },
+    "disclaimer": {
+      "en": "This experience is for light self-observation only and is not a professional psychological assessment.",
+      "zh": "本测试仅用于轻量自我观察，不构成专业心理评估。"
+    }
+  },
+  "scoring": {
+    "levelThresholds": {
+      "L": {
+        "min": 0,
+        "max": 3
+      },
+      "M": {
+        "min": 4,
+        "max": 7
+      },
+      "H": {
+        "min": 8,
+        "max": 10
+      }
+    },
+    "levelToNumber": {
+      "L": 1,
+      "M": 2,
+      "H": 3
+    }
+  },
+  "ui": {
+    "startButtonText": {
+      "en": "Start Test",
+      "zh": "开始测试"
+    },
+    "resultHero": {
+      "eyebrow": {
+        "en": "Your Main Type",
+        "zh": "你的主类型"
+      },
+      "revealLead": {
+        "en": "You are most aligned with",
+        "zh": "你最接近的人格类型是"
+      },
+      "codeLabel": {
+        "en": "Type Code",
+        "zh": "类型代码"
+      }
+    },
+    "resultSections": {
+      "dimensionOverview": {
+        "en": "Dimension Overview",
+        "zh": "维度概览"
+      },
+      "personalityReading": {
+        "en": "Interpretation",
+        "zh": "人格说明"
+      },
+      "nextStep": {
+        "en": "Next Step",
+        "zh": "下一步"
+      },
+      "matchDetails": {
+        "en": "Match Details",
+        "zh": "匹配细节"
+      }
+    },
+    "resultDimensionMeta": {
+      "score": {
+        "en": "Score",
+        "zh": "分数"
+      },
+      "level": {
+        "en": "Level",
+        "zh": "等级"
+      }
+    },
+    "resultMatchMeta": {
+      "userPattern": {
+        "en": "User pattern",
+        "zh": "用户模式"
+      },
+      "matchedPattern": {
+        "en": "Matched pattern",
+        "zh": "匹配模式"
+      },
+      "distance": {
+        "en": "Manhattan distance",
+        "zh": "曼哈顿距离"
+      }
+    },
+    "resultLead": {
+      "en": "This result suggests the style you most naturally lean toward when thinking, working, and relating to people.",
+      "zh": "这个结果描述了你在思考、做事与连接他人时，更自然流露出的风格倾向。"
+    },
+    "restartHint": {
+      "en": "Restart the test to clear all answers and return to the home page.",
+      "zh": "重新测试将清空当前全部答案，并返回首页重新开始。"
+    },
+    "restartButtonText": {
+      "en": "Restart Test",
+      "zh": "重新测试"
+    },
+    "quizIntro": "Batch 1 only validates entry into question 1.",
+    "loadingText": "Loading local test configuration...",
+    "errorTitle": "Initialization Failed",
+    "errorHint": "Please check local JSON files and refresh the page."
+  },
+  "deployment": {
+    "target": "onlyznhy.github.io",
+    "basePath": "/"
+  }
+}
