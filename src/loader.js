@@ -1,8 +1,10 @@
+const BASE_URL = import.meta.env.BASE_URL ?? '/';
+
 const DATA_FILES = {
-  questions: '/data/questions.json',
-  dimensions: '/data/dimensions.json',
-  types: '/data/types.json',
-  config: '/data/config.json',
+  questions: new URL('data/questions.json', window.location.origin + BASE_URL).pathname,
+  dimensions: new URL('data/dimensions.json', window.location.origin + BASE_URL).pathname,
+  types: new URL('data/types.json', window.location.origin + BASE_URL).pathname,
+  config: new URL('data/config.json', window.location.origin + BASE_URL).pathname,
 };
 
 async function fetchJson(path) {
